@@ -1,0 +1,7 @@
+volume
+through-holes
+counterbore
+corners
+mounting-holes
+motor-holes
+cable-notch
